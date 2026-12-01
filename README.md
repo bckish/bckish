@@ -1,47 +1,37 @@
-# Hi, I'm Kishore Billu 👋
+# Kishore Billu | DevOps & Platform Engineer
 
-### DevOps · Cloud · Platform Engineer
+Germany-based DevOps and Cloud Engineer with 4+ years of experience. I focus on Kubernetes platforms, infrastructure automation, secure delivery, reliability engineering and the operational lifecycle of ML systems.
 
-I’m a Germany-based DevOps and Cloud Engineer with 4+ years of experience building secure, automated, and scalable infrastructure. My focus is cloud-native platforms, Kubernetes, Infrastructure as Code, GitOps, and reliable delivery pipelines.
+[Portfolio & project evidence](https://github.com/bckish/devops-cloud-portfolio) · [Portfolio website](https://bckish.github.io/devops-cloud-portfolio/) · [LinkedIn](https://www.linkedin.com/in/kishorebillu/) · [Email](mailto:bckishore21@gmail.com)
 
-[Portfolio](https://bckish.github.io/) · [20 project portfolio](https://bckish.github.io/devops-cloud-portfolio/) · [LinkedIn](https://www.linkedin.com/in/kishorebillu/)
+## Selected engineering projects
 
-## What I work with
+Start here for architecture, reproducible commands, test results and limitations. These independent projects use local infrastructure and synthetic data; cloud-specific resources are mock-validated where appropriate.
+
+| Project | Demonstrated engineering |
+| --- | --- |
+| [FinTech DevSecOps platform](https://github.com/bckish/devsecops-eks-jenkins-argocd) | Multi-language checkout, Jenkins CI, Helm/Argo CD, durable payment/outbox lab, Prometheus, Grafana and Jaeger. |
+| [Kubernetes progressive delivery](https://github.com/bckish/kubernetes-blue-green-delivery) | Argo CD and Flux, three-language rollouts/rollback, signed gates, TLS registry, local Litmus recovery. |
+| [Terraform EKS platform](https://github.com/bckish/terraform-eks-platform) | Private network and managed-node configuration with mocked plans; actual local upgrade rehearsal and bounded capacity forecasting. |
+| [MLOps model lifecycle](https://github.com/bckish/Fundamentals-of-MLOps/tree/main/labs/synthetic-fraud) | DVC, MLflow registry, KServe, Argo CD model promotion/rollback and Prometheus drift telemetry on synthetic data. |
+| [AIOps Kubernetes triage](https://github.com/bckish/k8sgpt-ollama-cluster-triage) | Read-only K8sGPT/Ollama diagnostics, evaluated against labeled fixtures; human review required. |
+| [Observability & runtime monitoring](https://github.com/bckish/elk-log-aggregation-pipeline) | Alloy/Loki/Grafana, Fluentd/OpenSearch, local search-cluster recovery and defensive Falco audit alert routing. |
+
+**65 of 65 bootcamp-aligned exercises** are covered by runnable local equivalents or explicitly mocked validation, with [numbered evidence and limitations](https://github.com/bckish/devops-cloud-portfolio/blob/main/docs/bootcamp-coverage.md). This is a portfolio learning milestone, not an official course credential or production deployment claim.
+
+## Technical toolkit
 
 | Area | Technologies |
 | --- | --- |
-| Cloud | AWS, Azure |
-| Containers | Docker, Kubernetes, Helm, EKS, AKS |
-| Infrastructure as Code | Terraform, Ansible |
-| CI/CD & GitOps | GitHub Actions, Azure DevOps, Jenkins, GitLab CI, Argo CD, FluxCD |
-| Observability | Prometheus, Grafana, Kibana, CloudWatch, Azure Monitor |
-| Automation | Python, Bash, Java |
-| Data & Messaging | Kafka, RabbitMQ, PostgreSQL, MySQL, MongoDB, Redis |
-
-## Featured projects
-
-- [AWS EKS Three-Tier Platform](https://github.com/bckish/aws-eks-three-tier-platform) — GitOps, CI/CD, and observability for an EKS application platform.
-- [Azure AKS GitOps Platform](https://github.com/bckish/azure-aks-gitops-platform) — AKS delivery with FluxCD, GitLab CI, and Vault.
-- [EKS GitOps Observability](https://github.com/bckish/eks-gitops-observability) — Argo CD, Prometheus, Grafana, and AWS load-balancing.
-- [AWS FinOps Automation](https://github.com/bckish/aws-finops-automation) — Cost Explorer reporting and cloud lifecycle automation.
-- [K8sGPT + Ollama Cluster Triage](https://github.com/bckish/k8sgpt-ollama-cluster-triage) — Local-first AI-assisted Kubernetes diagnostics.
-- [All DevOps & Cloud Projects](https://bckish.github.io/devops-cloud-portfolio/)
+| Cloud & infrastructure | AWS, Azure, Terraform, Ansible |
+| Platform & delivery | Docker, Kubernetes, Helm, Jenkins, GitHub Actions, Azure DevOps, GitLab CI, Argo CD, Flux |
+| Reliability & observability | Prometheus, Grafana, Loki, OpenSearch, Jaeger, Falco, Velero |
+| Data & automation | Python, Bash, Java, Go, Kafka, PostgreSQL, MySQL, MongoDB, Valkey |
+| ML & AI infrastructure | DVC, MLflow, KServe, K8sGPT, Ollama |
 
 ## Certifications
 
-- AWS Certified DevOps Engineer – Professional (valid through August 2027)
-- Microsoft Certified: DevOps Engineer Expert (valid through March 2026)
-- HashiCorp Certified: Terraform Associate (valid through January 2026)
-- AWS Certified Solutions Architect – Associate (credential history; expired August 2025)
+- AWS Certified DevOps Engineer – Professional — documented validity through August 2027.
+- Credential history (last documented validity): Microsoft Certified: DevOps Engineer Expert (March 2026), HashiCorp Certified: Terraform Associate (January 2026), AWS Certified Solutions Architect – Associate (August 2025). Renewals are not represented here.
 
-## Currently focused on
-
-- Cloud-native platform engineering
-- MLOps and AI infrastructure
-- Crossplane, Backstage, OpenTofu, and Kubernetes security
-
-## Collaboration
-
-I’m open to collaborating on DevOps, Kubernetes, platform engineering, and cloud automation projects.
-
-Reach me at [bckishore21@gmail.com](mailto:bckishore21@gmail.com).
+I welcome conversations about DevOps, platform engineering, Kubernetes, SRE, cloud automation and MLOps infrastructure roles in Germany.
