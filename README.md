@@ -4,6 +4,10 @@ Germany-based DevOps and Cloud Engineer with 4+ years of experience. I focus on 
 
 [Portfolio & project evidence](https://github.com/bckish/devops-cloud-portfolio) · [Portfolio website](https://bckish.github.io/devops-cloud-portfolio/) · [LinkedIn](https://www.linkedin.com/in/kishorebillu/) · [Email](mailto:bckishore21@gmail.com)
 
+## FinTech capstone reconstruction
+
+After completing the Wezva bootcamp, I rebuilt the checkout flow in a private integration lab. Five services passed a synthetic checkout test in GitHub Actions. Four environment plans passed with a mock AWS provider. [Explore the public checkout implementation](https://github.com/bckish/devsecops-eks-jenkins-argocd) · [Fraud model and tests](https://github.com/bckish/Fundamentals-of-MLOps/tree/main/labs/synthetic-fraud)
+
 ## Selected engineering projects
 
 Start here for architecture, reproducible commands, test results and limitations. These independent projects use local infrastructure and synthetic data; cloud-specific resources are mock-validated where appropriate.
