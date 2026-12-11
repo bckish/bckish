@@ -6,7 +6,7 @@ Germany-based DevOps and Cloud Engineer with 4+ years of experience. I focus on 
 
 ## FinTech capstone reconstruction
 
-After completing the Wezva bootcamp, I rebuilt the checkout flow in a private integration lab. Five services passed a synthetic checkout test in GitHub Actions. Four environment plans passed with a mock AWS provider. [Explore the public checkout implementation](https://github.com/bckish/devsecops-eks-jenkins-argocd) · [Fraud model and tests](https://github.com/bckish/Fundamentals-of-MLOps/tree/main/labs/synthetic-fraud)
+After completing the Wezva bootcamp, I rebuilt the checkout flow in the [FinTech capstone lab](https://github.com/bckish/fintech-capstone-lab). Five services passed a synthetic checkout test in GitHub Actions. Four environment plans passed with a mock AWS provider. [Explore the public checkout implementation](https://github.com/bckish/devsecops-eks-jenkins-argocd) · [Fraud model and tests](https://github.com/bckish/Fundamentals-of-MLOps/tree/main/labs/synthetic-fraud)
 
 ## Selected engineering projects
 
