@@ -1,8 +1,8 @@
 # Kishore Billu | DevOps & Platform Engineer
 
-Germany-based DevOps and Cloud Engineer with 4+ years of experience. I focus on Kubernetes platforms, infrastructure automation, secure delivery, reliability engineering and the operational lifecycle of ML systems.
+I’m a DevOps and Cloud Engineer based in Germany. I focus on Kubernetes platforms, infrastructure automation, secure delivery, reliability engineering and the operational lifecycle of ML systems.
 
-[Portfolio & project evidence](https://github.com/bckish/devops-cloud-portfolio) · [Portfolio website](https://bckish.github.io/devops-cloud-portfolio/) · [LinkedIn](https://www.linkedin.com/in/kishorebillu/) · [Email](mailto:bckishore21@gmail.com)
+[Portfolio](https://bckish.github.io/) · [Engineering projects](https://bckish.github.io/#projects) · [Credentials](https://bckish.github.io/certifications.html) · [LinkedIn](https://www.linkedin.com/in/kishorebillu/) · [Email](mailto:bckishore21@gmail.com)
 
 ## FinTech capstone reconstruction
 
